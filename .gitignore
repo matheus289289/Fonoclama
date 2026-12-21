@@ -1,0 +1,16 @@
+# segredos (token do atendente, SECRET_KEY)
+.env
+
+# ambiente virtual e cache
+venv/
+.venv/
+__pycache__/
+
+# arquivos gerados
+trabalho/
+build/
+dist/
+*.exe
+
+# modelo da IA (~170 MB; o GitHub recusa arquivos acima de 100 MB)
+modelos/
